@@ -1,0 +1,2 @@
+# Customer-Success-
+A dedicated repository for Customer Success documentation, including all metric definitions, table schemas, and core CS definitions. This resource promotes consistency and provides a single, reliable reference point for our team.
